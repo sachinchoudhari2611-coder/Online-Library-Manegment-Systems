@@ -8,7 +8,10 @@ AC-1: Given: Student can enter book title.
       
 ##DOD: 
 1:search functionality is already done.
+
 2:search by author functionality work.
+
 3:matching result are display.
+
 4:no critical bug is remain.
 
